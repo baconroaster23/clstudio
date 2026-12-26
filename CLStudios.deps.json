@@ -7,7 +7,7 @@
   "targets": {
     ".NETCoreApp,Version=v8.0": {},
     ".NETCoreApp,Version=v8.0/win-x64": {
-      "CLStudios/2.0.0": {
+      "CLStudios/3.0.0": {
         "dependencies": {
           "AvalonEdit": "6.3.0.90",
           "ICSharpCode.Decompiler": "11.3.0.10298",
@@ -103,7 +103,7 @@
     }
   },
   "libraries": {
-    "CLStudios/2.0.0": {
+    "CLStudios/3.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
